@@ -1,0 +1,40 @@
+name: jamset_new
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  sqflite_common_ffi: ^2.3.0
+  path_provider: ^2.1.1
+  url_launcher: ^6.1.11
+  file_picker: ^5.5.0
+  csv: ^5.0.3
+  open_filex: ^4.3.3
+  sqflite_common_ffi_web: 1.0.1+2
+  open_file: ^3.3.1
+  shared_preferences: ^2.2.2
+  http: ^1.1.0
+  permission_handler: ^11.0.1
+  speech_to_text: ^6.6.0
+  data_table_2: ^2.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/SfondoLibriRBeAebCubista.jpg
+    - assets/databases/VecchioDb.db
+    - assets/databases/DBGlobale_seed.db
